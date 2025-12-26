@@ -1,0 +1,2 @@
+# tricheck
+App gestione attività
